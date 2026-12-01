@@ -1,5 +1,5 @@
 SELECT dossier, echeance, montant, statut
 FROM impayes
-WHERE nature = '050';
+WHERE nature = '060';
 
 --test 2
